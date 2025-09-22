@@ -18,7 +18,7 @@ int main(void) {
     // TODO 2: Print the sum of a and b
     printf("Sum: %d\n", a + b );
 
-    // TODO 3: Print the difference (a - b)
+    // TODO 3r: Print the difference (a - b)
     printf("Difference: %d\n", a - b );
 
     // TODO 4: Print the product (a * b)
